@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.8" client="site" method="upgrade">
+	<name>MOD_DEPUTYSEARCH</name>
+	<creationDate></creationDate>
+	<author></author>
+	<authorEmail></authorEmail>
+	<authorUrl></authorUrl>
+	<copyright></copyright>
+	<license></license>
+	<version>1.0.0</version>
+	<description>MOD_DEPUTYSEARCH_XML_DESCRIPTION</description>
+
+	<files>
+	    <filename module="mod_deputysearch">mod_deputysearch.php</filename>
+        <filename>mod_deputysearch.xml</filename>
+        <filename>index.html</filename>
+        <filename>helper.php</filename>
+        <filename>tmpl/default.php</filename>
+        <filename>tmpl/index.html</filename>
+		<folder>language</folder>
+		<folder>css</folder>
+		<folder>javascript</folder>
+	</files>
+	<languages>
+			<language tag="en-GB">language/ru-RU/ru-RU.mod_deputysearch.ini</language>
+			<language tag="en-GB">language/ru-RU/ru-RU.mod_deputysearch.sys.ini</language>
+	</languages>
+
+	<!-- Update servers -->
+	<!--updateservers>
+		<server type="extension" priority="1" name="[PROJECT_NAME]">https://www.example.com/mod_foo.xml</server>
+	</updateservers-->
+
+	<!--config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="domain"
+					type="url"
+					label="MOD_FOO_URL_LABEL"
+					description="MOD_FOO_URL_DESCRIPTION"
+					hint="https://www.example.com"
+					filter="url"
+					validate="url"
+				/>
+			</fieldset>
+			<fieldset
+					name="advanced">
+				<field
+						name="moduleclass_sfx"
+						type="text"
+						label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+						description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC" />
+			</fieldset>
+		</fields>
+	</config-->
+</extension>
